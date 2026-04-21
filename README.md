@@ -23,17 +23,6 @@ https://huggingface.co/deepinsight/inswapper/resolve/main/inswapper_128.onnx
 
 ---
 
-## 🗂️ Folder Structure
-
-project/
-│
-├── face_swap.py
-├── inswapper_128.onnx
-├── source.jpg
-└── target.jpg
-
----
-
 ## 🚀 Usage
 
 python face_swap.py
